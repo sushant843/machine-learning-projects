@@ -1,0 +1,115 @@
+{
+  "winning_model": "XGBoost (Class-Weighted)",
+  "base_model_family": "XGBoost",
+  "imbalance_strategy": "Class-Weighted",
+  "best_params": {
+    "n_estimators": 683,
+    "max_depth": 4,
+    "learning_rate": 0.017240892195821537,
+    "scale_pos_weight": 1.7336180394137353
+  },
+  "random_state": 42,
+  "cv_splits": 5,
+  "optuna_trials_per_model": 40,
+  "feature_columns": [
+    "CreditScore",
+    "Age",
+    "Tenure",
+    "Balance",
+    "NumOfProducts",
+    "EstimatedSalary",
+    "Geography",
+    "Gender",
+    "HasCrCard",
+    "IsActiveMember"
+  ],
+  "numerical_features": [
+    "CreditScore",
+    "Age",
+    "Tenure",
+    "Balance",
+    "NumOfProducts",
+    "EstimatedSalary"
+  ],
+  "categorical_features": [
+    "Geography",
+    "Gender"
+  ],
+  "binary_features": [
+    "HasCrCard",
+    "IsActiveMember"
+  ],
+  "transformed_feature_names": [
+    "CreditScore",
+    "Age",
+    "Tenure",
+    "Balance",
+    "NumOfProducts",
+    "EstimatedSalary",
+    "Geography_France",
+    "Geography_Germany",
+    "Geography_Spain",
+    "Gender_Female",
+    "Gender_Male",
+    "HasCrCard",
+    "IsActiveMember"
+  ],
+  "selected_threshold": 0.41,
+  "threshold_selection_objective": "Maximize out-of-fold F1-score on 5-fold Stratified CV training predictions",
+  "cv_metrics_default_threshold": {
+    "roc_auc": 0.8652683206364188,
+    "pr_auc": 0.7010877771444747,
+    "precision": 0.6706477718986585,
+    "recall": 0.579754601226994,
+    "f1": 0.6216334599123827,
+    "accuracy": 0.8563750000000001
+  },
+  "test_metrics_default_threshold": {
+    "ROC-AUC": 0.8706595655748198,
+    "PR-AUC": 0.7188541948570082,
+    "Precision": 0.6704225352112676,
+    "Recall": 0.5847665847665847,
+    "F1-Score": 0.6246719160104987,
+    "Accuracy": 0.857
+  },
+  "test_metrics_selected_threshold": {
+    "ROC-AUC": 0.8706595655748198,
+    "PR-AUC": 0.7188541948570082,
+    "Precision": 0.5938864628820961,
+    "Recall": 0.6683046683046683,
+    "F1-Score": 0.6289017341040463,
+    "Accuracy": 0.8395
+  },
+  "test_confusion_matrix_selected_threshold": [
+    [
+      1407,
+      186
+    ],
+    [
+      135,
+      272
+    ]
+  ],
+  "top_shap_features": [
+    {
+      "Feature": "Age",
+      "Mean |SHAP|": 0.8515864014625549
+    },
+    {
+      "Feature": "NumOfProducts",
+      "Mean |SHAP|": 0.8103848099708557
+    },
+    {
+      "Feature": "IsActiveMember",
+      "Mean |SHAP|": 0.38853758573532104
+    },
+    {
+      "Feature": "Balance",
+      "Mean |SHAP|": 0.24457910656929016
+    },
+    {
+      "Feature": "Gender_Female",
+      "Mean |SHAP|": 0.24217748641967773
+    }
+  ]
+}

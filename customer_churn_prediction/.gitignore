@@ -1,0 +1,28 @@
+# Python caches & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Streamlit secrets & environment variables
+.streamlit/secrets.toml
+.env
+.env.*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Keep models/churn_pipeline.joblib, models/model_config.json, and data/Churn_Modelling.csv
+# tracked for Streamlit Community Cloud deployment (combined size < 2 MB).
